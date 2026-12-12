@@ -20,3 +20,4 @@ https://mtpro.xyz/socks5-ru
 
 Бот: https://t.me/mtpro_xyz_bot  
 Канал: https://t.me/mtpro_xyz
+http://66.252.54.34:80
