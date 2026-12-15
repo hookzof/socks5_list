@@ -14,6 +14,7 @@ Channel: https://t.me/mtpro_xyz
 ---
 
 Прокси для Telegram (прокси для телеграмм/телеграм/тг):  
+Зеркало: https://storage.googleapis.com/mtpro.xyz/index.html  
 https://mtpro.xyz/mtproto-ru  
 https://mtpro.xyz/webproxy-ru  
 https://mtpro.xyz/socks5-ru  
